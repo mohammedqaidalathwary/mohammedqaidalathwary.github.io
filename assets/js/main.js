@@ -144,3 +144,46 @@ Object.assign(translations,{
   "My work includes the design and development of NeuroCortex SRDF (Self-Reinforcing Development Framework), alongside a connected series of empirical and functional studies. These projects examine reliable evaluation in imbalanced classification, decision-threshold effects, reproducible experimental methodology, and the generation, evaluation, and authorization of structural changes during system execution.":"مطوّر إطار NeuroCortex SRDF (إطار التطوير ذاتي التعزيز)، إلى جانب سلسلة مترابطة من الدراسات التجريبية والوظيفية. وتتناول هذه المشاريع موثوقية التقييم في التصنيف غير المتوازن، وتأثير عتبات القرار، والمنهجيات التجريبية القابلة لإعادة الإنتاج، وآليات توليد التغييرات البنيوية وتقييمها واعتمادها أثناء تشغيل النظام.",
   "The research programme is documented through study protocols, execution records, empirical results, and software artifacts, with an emphasis on traceability and clear limits on the conclusions supported by each study.":"يوثّق هذا المسار البحثي من خلال بروتوكولات الدراسات وسجلات التنفيذ والنتائج التجريبية والمخرجات البرمجية، مع التركيز على قابلية تتبع الأدلة وتحديد نطاق الاستنتاجات التي تدعمها كل دراسة."
 });
+
+
+// Complete Arabic translations for all study titles and study-page headings.
+Object.assign(translations,{
+  "S08 — Threshold Correction, Not Rebalancing: A Pre-registered Generalization Study of Benchmark-Practice Inflation in Imbalanced Tabular Classification": "S08 — تصحيح العتبة لا إعادة التوازن: دراسة مسجّلة مسبقًا لتعميم تضخّم الأداء الناتج عن ممارسات التقييم المرجعي في تصنيف البيانات الجدولية غير المتوازنة",
+  "S07 — Does Class-Imbalance Correction Beat a Threshold-Corrected Control? A Catalog-Wide Confirmatory Study of Benchmark-Practice Bias in Imbalanced Classification": "S07 — هل تتفوق معالجة عدم توازن الفئات على خط أساس مصحح العتبة؟ دراسة تأكيدية شاملة لفحوص التحيّز الناتج عن ممارسات التقييم المرجعي في التصنيف غير المتوازن",
+  "S06 — Arbiter Revision Suite: A Multi-Stage Evaluation of Utility-Signal Selection, Decision-Threshold Recalibration, and Candidate-Pool Expansion in the NeuroCortex Self-Reinforcing Development Framework": "S06 — سلسلة مراجعات المحكّم: تقييم متعدد المراحل لاختيار إشارة المنفعة وإعادة معايرة عتبة القرار وتوسيع مجموعة البدائل في إطار NeuroCortex SRDF للتطوير ذاتي التعزيز",
+  "S05 — Extended Comparative Evaluation of NeuroCortex SRDF Against SMOTE+Random Forest, Cost-Sensitive Random Forest, ADASYN+Random Forest, and EasyEnsemble on a Frozen OpenML Cohort": "S05 — تقييم مقارن موسّع لإطار NeuroCortex SRDF مقابل SMOTE+Random Forest وCost-Sensitive Random Forest وADASYN+Random Forest وEasyEnsemble على مجموعة بيانات ثابتة من OpenML",
+  "S04 — Empirical Generalization Evaluation of NeuroCortex SRDF on OpenML Binary Tabular Classification Datasets: A Frozen 45-Dataset Cohort with Repeated Stratified Cross-Validation": "S04 — تقييم التعميم التجريبي لإطار NeuroCortex SRDF على مجموعات بيانات OpenML الجدولية ثنائية التصنيف: عينة ثابتة من 45 مجموعة بيانات باستخدام التحقق المتقاطع الطبقي المتكرر",
+  "S03 — Functional Validation of the NeuroCortex SRDF Generator–Arbiter Cycle: A Five-Seed Evaluation of Candidate Generation, Evaluation, Authorization, and Controlled Structural Change": "S03 — التحقق الوظيفي من دورة المولّد والمحكّم في NeuroCortex SRDF: تقييم بخمس بذور لتوليد البدائل وتقييمها واعتمادها وإجراء التغييرات البنيوية المنضبطة",
+  "S01 — Foundational Executable Prototype of NeuroCortex SRDF: Feasibility Demonstration of an End-to-End, Evidence-Governed Runtime Structural Adaptation Workflow": "S01 — النموذج التنفيذي التأسيسي لإطار NeuroCortex SRDF: إثبات جدوى سير عمل متكامل للتكيف البنيوي أثناء التشغيل ومحكوم بالأدلة",
+  "Foundational Executable Prototype of NeuroCortex SRDF: Feasibility Demonstration of an End-to-End, Evidence-Governed Runtime Structural Adaptation Workflow": "النموذج التنفيذي التأسيسي لإطار NeuroCortex SRDF: إثبات جدوى سير عمل متكامل للتكيف البنيوي أثناء التشغيل ومحكوم بالأدلة",
+  "Functional Validation of the NeuroCortex SRDF Generator–Arbiter Cycle: A Five-Seed Evaluation of Candidate Generation, Evaluation, Authorization, and Controlled Structural Change": "التحقق الوظيفي من دورة المولّد والمحكّم في NeuroCortex SRDF: تقييم بخمس بذور لتوليد البدائل وتقييمها واعتمادها وإجراء التغييرات البنيوية المنضبطة",
+  "Empirical Generalization Evaluation of NeuroCortex SRDF on OpenML Binary Tabular Classification Datasets: A Frozen 45-Dataset Cohort with Repeated Stratified Cross-Validation": "تقييم التعميم التجريبي لإطار NeuroCortex SRDF على مجموعات بيانات OpenML الجدولية ثنائية التصنيف: عينة ثابتة من 45 مجموعة بيانات باستخدام التحقق المتقاطع الطبقي المتكرر",
+  "Extended Comparative Evaluation of NeuroCortex SRDF Against SMOTE+Random Forest, Cost-Sensitive Random Forest, ADASYN+Random Forest, and EasyEnsemble on a Frozen OpenML Cohort": "تقييم مقارن موسّع لإطار NeuroCortex SRDF مقابل SMOTE+Random Forest وCost-Sensitive Random Forest وADASYN+Random Forest وEasyEnsemble على مجموعة بيانات ثابتة من OpenML",
+  "Arbiter Revision Suite: A Multi-Stage Evaluation of Utility-Signal Selection, Decision-Threshold Recalibration, and Candidate-Pool Expansion in the NeuroCortex Self-Reinforcing Development Framework": "سلسلة مراجعات المحكّم: تقييم متعدد المراحل لاختيار إشارة المنفعة وإعادة معايرة عتبة القرار وتوسيع مجموعة البدائل في إطار NeuroCortex SRDF للتطوير ذاتي التعزيز",
+  "Does Class-Imbalance Correction Beat a Threshold-Corrected Control? A Catalog-Wide Confirmatory Study of Benchmark-Practice Bias in Imbalanced Classification": "هل تتفوق معالجة عدم توازن الفئات على خط أساس مصحح العتبة؟ دراسة تأكيدية شاملة لفحوص التحيّز الناتج عن ممارسات التقييم المرجعي في التصنيف غير المتوازن",
+  "Threshold Correction, Not Rebalancing: A Pre-registered Generalization Study of Benchmark-Practice Inflation in Imbalanced Tabular Classification": "تصحيح العتبة لا إعادة التوازن: دراسة مسجّلة مسبقًا لتعميم تضخّم الأداء الناتج عن ممارسات التقييم المرجعي في تصنيف البيانات الجدولية غير المتوازنة",
+  "Research Projects": "المشاريع البحثية",
+  "RESEARCH PROJECTS": "المشاريع البحثية",
+  "A connected research programme presented in chronological order, from the foundational NeuroCortex SRDF prototype through successive evaluation stages and the studies of benchmark-practice inflation in imbalanced classification.": "برنامج بحثي مترابط معروض بترتيب زمني، بدءًا من النموذج التأسيسي لإطار NeuroCortex SRDF، مرورًا بمراحل التقييم المتتابعة، وصولًا إلى الدراسات المتعلقة بتضخّم الأداء الناتج عن ممارسات التقييم المرجعي في التصنيف غير المتوازن.",
+  "Study protocol": "بروتوكول الدراسة",
+  "Results and supporting evidence": "النتائج والأدلة الداعمة",
+  "Study protocol and pre-specified comparisons": "بروتوكول الدراسة والمقارنات المحددة مسبقًا",
+  "Results and statistical analysis": "النتائج والتحليل الإحصائي",
+  "S06 preregistration and freeze bundle": "التسجيل المسبق وحزمة التجميد الخاصة بـ S06",
+  "Arbiter revision results": "نتائج مراجعات المحكّم",
+  "Comparative evaluation protocol": "بروتوكول التقييم المقارن",
+  "Comparative results and counterfactual analysis": "النتائج المقارنة والتحليل الافتراضي المضاد",
+  "S04/R4 protocol and cohort definition": "بروتوكول S04/R4 وتعريف العينة",
+  "Run outcomes and statistical summaries": "مخرجات التشغيل والملخصات الإحصائية",
+  "Generator–Arbiter validation setup": "إعداد التحقق من المولّد والمحكّم",
+  "Five-seed execution records": "سجلات التنفيذ بخمس بذور",
+  "Foundational executable prototype": "النموذج التنفيذي التأسيسي",
+  "Scope, provenance, and reproduction notes": "النطاق والمصدر وملاحظات إعادة الإنتاج",
+  "RESEARCH STUDY · (S08)": "الدراسة البحثية · (S08)",
+  "RESEARCH STUDY · (S07)": "الدراسة البحثية · (S07)",
+  "RESEARCH STUDY · (S06)": "الدراسة البحثية · (S06)",
+  "RESEARCH STUDY · (S05)": "الدراسة البحثية · (S05)",
+  "RESEARCH STUDY · (S04)": "الدراسة البحثية · (S04)",
+  "RESEARCH STUDY · (S03)": "الدراسة البحثية · (S03)",
+  "RESEARCH STUDY · (S01)": "الدراسة البحثية · (S01)"
+});
