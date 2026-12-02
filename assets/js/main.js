@@ -109,4 +109,15 @@ Object.assign(translations,{
 
 Object.assign(translations,{"Yemen":"اليمن","ABOUT":"نبذة عن الباحث","RESEARCH INTERESTS":"الاهتمامات البحثية","COMPLETED RESEARCH OUTPUT":"المخرجات البحثية المنجزة","RESEARCH DISCOVERY & INDEXING":"اكتشاف الأبحاث وفهرستها","ACADEMIC PROFILES":"الملفات الأكاديمية","CONTACT":"التواصل","ORCID":"معرّف ORCID"});
 
+
+Object.assign(translations,{
+  "ABOUT THE RESEARCHER":"نبذة عن الباحث",
+  "About the Researcher":"نبذة عن الباحث",
+  "I am an engineer and researcher working across machine learning, artificial intelligence, and the design of adaptive computational systems. My research focuses on making machine-learning evaluation more reliable and developing evidence-governed mechanisms for controlled structural adaptation in AI systems.":"أنا مهندس وباحث أعمل في مجالات تعلّم الآلة والذكاء الاصطناعي وتصميم الأنظمة الحاسوبية التكيفية. يتركز عملي البحثي على رفع موثوقية تقييم نماذج تعلّم الآلة وتطوير آليات محكومة بالأدلة لإجراء تغييرات بنيوية مضبوطة في أنظمة الذكاء الاصطناعي.",
+  "My work includes the design and development of NeuroCortex SRDF (Self-Reinforcing Development Framework), alongside a connected series of empirical and functional studies. These projects examine reliable evaluation in imbalanced classification, decision-threshold effects, reproducible experimental methodology, and the generation, evaluation, and authorization of structural changes during system execution.":"يشمل عملي تصميم وتطوير إطار NeuroCortex SRDF (إطار التطوير ذاتي التعزيز)، إلى جانب سلسلة مترابطة من الدراسات التجريبية والوظيفية. وتتناول هذه المشاريع موثوقية التقييم في التصنيف غير المتوازن، وتأثير عتبات القرار، والمنهجيات التجريبية القابلة لإعادة الإنتاج، وآليات توليد التغييرات البنيوية وتقييمها واعتمادها أثناء تشغيل النظام.",
+  "The research programme is documented through study protocols, execution records, empirical results, and software artifacts, with an emphasis on traceability and clear limits on the conclusions supported by each study.":"يوثّق هذا المسار البحثي من خلال بروتوكولات الدراسات وسجلات التنفيذ والنتائج التجريبية والمخرجات البرمجية، مع التركيز على قابلية تتبع الأدلة وتحديد نطاق الاستنتاجات التي تدعمها كل دراسة.",
+  "Research built on evidence.":"نبذة عن الباحث",
+  "Researcher studying empirical machine-learning methodology, reliable model evaluation, and controlled runtime structural adaptation.":"مهندس وباحث في تعلّم الآلة والذكاء الاصطناعي، ومطوّر إطار NeuroCortex SRDF للأنظمة التكيفية المحكومة بالأدلة."
+});
+
 setLanguage(document.documentElement.lang==="ar"?"ar":"en");
