@@ -1,2 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://mohammedqaidalathwary.github.io/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://mohammedqaidalathwary.github.io/</loc></url>
+  <url><loc>https://mohammedqaidalathwary.github.io/research/</loc></url>
+  <url><loc>https://mohammedqaidalathwary.github.io/research/threshold-correction-not-rebalancing/</loc></url>
+  <url><loc>https://mohammedqaidalathwary.github.io/research/class-imbalance-correction-threshold-corrected-control/</loc></url>
+  <url><loc>https://mohammedqaidalathwary.github.io/research/arbiter-revision-suite/</loc></url>
+  <url><loc>https://mohammedqaidalathwary.github.io/research/extended-comparative-evaluation-neurocortex-srdf/</loc></url>
+  <url><loc>https://mohammedqaidalathwary.github.io/research/neurocortex-srdf-openml-generalization-evaluation/</loc></url>
+  <url><loc>https://mohammedqaidalathwary.github.io/research/neurocortex-srdf-generator-arbiter-functional-validation/</loc></url>
+  <url><loc>https://mohammedqaidalathwary.github.io/research/foundational-executable-prototype-neurocortex-srdf/</loc></url>
+</urlset>
