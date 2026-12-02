@@ -733,3 +733,18 @@ a,button,select{touch-action:manipulation}
 html[dir="rtl"] .nav-links{align-items:stretch}
 html[dir="rtl"] .hero-meta{direction:rtl;align-items:flex-start}
 html[dir="rtl"] .study-heading{direction:rtl}
+
+
+/* Prevent the researcher's first name from breaking mid-word on narrow phones. */
+@media(max-width:600px){
+  .hero h1{
+    font-size:clamp(1.55rem,7.2vw,1.9rem);
+    letter-spacing:-.035em;
+    overflow-wrap:normal;
+    word-break:normal;
+    hyphens:none;
+  }
+}
+@media(max-width:360px){
+  .hero h1{font-size:1.55rem}
+}
