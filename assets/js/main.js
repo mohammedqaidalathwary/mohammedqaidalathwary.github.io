@@ -92,10 +92,9 @@ document.title=ar?"محمد قائد الاثوري | الباحث والأبح�
 const desc=document.querySelector('meta[name="description"]');if(desc&&originalDescription)desc.content=ar?"الموقع الأكاديمي الرسمي لمحمد قائد الاثوري: الاهتمامات البحثية والمشاريع والمنشورات والملفات العلمية.":originalDescription;
 const og=document.querySelector('meta[property="og:description"]');if(og&&originalOg)og.content=ar?"أبحاث في منهجيات تعلم الآلة التجريبية وتقييم النماذج وأنظمة الذكاء الاصطناعي ذاتية التطور.":originalOg;
 if(languageSelect){languageSelect.value=ar?"ar":"en";languageSelect.setAttribute("aria-label",ar?"اختر اللغة":"Select language");}
-try{localStorage.setItem("mqa-language",ar?"ar":"en");}catch(e){}
+
 }
-let saved="en";try{saved=localStorage.getItem("mqa-language")||"en";}catch(e){}
-setLanguage(saved);if(languageSelect)languageSelect.addEventListener("change",()=>setLanguage(languageSelect.value));
+setLanguage("en");if(languageSelect)languageSelect.addEventListener("change",()=>setLanguage(languageSelect.value));
 
 Object.assign(translations,{
     "The first executable demonstration of NeuroCortex SRDF. Using a bounded illustrative runtime setting, it exercises the full sequence: observe the context (including class-imbalance information), analyse it, generate a candidate structural adaptation, evaluate the candidate, authorize or reject it through the Arbiter, and record the outcome. Its purpose is to establish implementation feasibility of the complete workflow; it is not a benchmark and makes no claim of statistical significance or predictive superiority.":"أول تنفيذ تجريبي قابل للتشغيل لإطار NeuroCortex SRDF. يستخدم بيئة توضيحية محدودة لاختبار التسلسل الكامل: رصد السياق، بما في ذلك معلومات عدم توازن الفئات، وتحليله، وتوليد تعديل بنيوي مرشح، وتقييمه، ثم اعتماد التعديل أو رفضه بواسطة المحكّم وتسجيل النتيجة. هدف هذه المرحلة إثبات إمكانية تنفيذ سير العمل كاملاً؛ وليست اختباراً معيارياً ولا تقدم ادعاءً بالدلالة الإحصائية أو التفوق التنبؤي.",
