@@ -91,14 +91,14 @@ const aboutSection=document.querySelector("#about .container");
 if(aboutSection){
   const aboutParagraphs=aboutSection.querySelectorAll(":scope > p");
   const aboutArabic=[
-    "أنا مهندس وباحث أعمل في مجالات تعلّم الآلة والذكاء الاصطناعي وتصميم الأنظمة الحاسوبية التكيفية. يتركز عملي البحثي على رفع موثوقية تقييم نماذج تعلّم الآلة وتطوير آليات محكومة بالأدلة لإجراء تغييرات بنيوية مضبوطة في أنظمة الذكاء الاصطناعي.",
-    "يشمل عملي تصميم وتطوير إطار NeuroCortex SRDF (إطار التطوير ذاتي التعزيز)، إلى جانب سلسلة مترابطة من الدراسات التجريبية والوظيفية. وتتناول هذه المشاريع موثوقية التقييم في التصنيف غير المتوازن، وتأثير عتبات القرار، والمنهجيات التجريبية القابلة لإعادة الإنتاج، وآليات توليد التغييرات البنيوية وتقييمها واعتمادها أثناء تشغيل النظام.",
-    "يوثّق هذا المسار البحثي من خلال بروتوكولات الدراسات وسجلات التنفيذ والنتائج التجريبية والمخرجات البرمجية، مع التركيز على قابلية تتبع الأدلة وتحديد نطاق الاستنتاجات التي تدعمها كل دراسة."
+    "مهندس يمني وباحث مستقل في مجالات تعلّم الآلة والذكاء الاصطناعي وتصميم الأنظمة الحاسوبية التكيفية.",
+    "مطوّر إطار NeuroCortex SRDF، وتتركز اهتماماته البحثية على موثوقية تقييم النماذج، والتصنيف غير المتوازن، والمنهجيات التجريبية القابلة لإعادة الإنتاج.",
+    "تتناول أعماله البحثية تطوير آليات محكومة بالأدلة لتقييم التغييرات البنيوية واعتمادها أثناء تشغيل أنظمة الذكاء الاصطناعي."
   ];
   const aboutEnglish=[
-    "I am an engineer and researcher working across machine learning, artificial intelligence, and the design of adaptive computational systems. My research focuses on making machine-learning evaluation more reliable and developing evidence-governed mechanisms for controlled structural adaptation in AI systems.",
-    "My work includes the design and development of NeuroCortex SRDF (Self-Reinforcing Development Framework), alongside a connected series of empirical and functional studies. These projects examine reliable evaluation in imbalanced classification, decision-threshold effects, reproducible experimental methodology, and the generation, evaluation, and authorization of structural changes during system execution.",
-    "The research programme is documented through study protocols, execution records, empirical results, and software artifacts, with an emphasis on traceability and clear limits on the conclusions supported by each study."
+    "Yemeni engineer and independent researcher in machine learning, artificial intelligence, and adaptive computational systems.",
+    "Developer of the NeuroCortex SRDF framework, with research interests in reliable model evaluation, imbalanced classification, and reproducible experimental methodology.",
+    "His research examines evidence-governed mechanisms for evaluating and authorizing structural changes during the operation of artificial intelligence systems."
   ];
   for(let i=0;i<3;i++){if(aboutParagraphs[i+1])aboutParagraphs[i+1].textContent=ar?aboutArabic[i]:aboutEnglish[i];}
 }
