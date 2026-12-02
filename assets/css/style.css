@@ -613,3 +613,15 @@ main > section.section .section-lead{max-width:950px;margin:0 0 30px;color:#5269
 .study-detail .study-summary{font-size:1.08rem}
 .study-detail .stage-card{background:#fbfcfd}
 @media(max-width:760px){.project-catalog{grid-template-columns:1fr}.project-card{padding:22px}}
+
+
+/* Readable researcher biography and restored bilingual navigation control. */
+#about .container.narrow{max-width:980px}
+#about h2{font-size:clamp(2rem,4vw,3rem);line-height:1.2}
+#about .section-lead{font-size:clamp(1.25rem,2.2vw,1.55rem);line-height:1.9;color:#30475d;font-weight:550}
+#about p:not(.eyebrow){font-size:1.12rem;line-height:1.9}
+.hero-lead{font-size:clamp(1.25rem,2.1vw,1.55rem);line-height:1.85;max-width:900px}
+.language-control{display:flex;align-items:center;margin-inline-start:auto;margin-inline-end:20px}
+.language-control select{font:inherit;font-size:.9rem;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:5px;padding:8px 12px;cursor:pointer}
+@media(max-width:800px){.language-control{margin-inline-start:auto;margin-inline-end:12px}}
+@media(max-width:620px){#about .section-lead{font-size:1.2rem}.language-control select{font-size:.82rem;padding:7px 8px}}
