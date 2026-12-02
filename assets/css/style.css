@@ -625,3 +625,16 @@ main > section.section .section-lead{max-width:950px;margin:0 0 30px;color:#5269
 .language-control select{font:inherit;font-size:.9rem;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:5px;padding:8px 12px;cursor:pointer}
 @media(max-width:800px){.language-control{margin-inline-start:auto;margin-inline-end:12px}}
 @media(max-width:620px){#about .section-lead{font-size:1.2rem}.language-control select{font-size:.82rem;padding:7px 8px}}
+
+
+/* Language selector: English is the initial page language; selector stays visible in the header. */
+.nav-wrap{gap:22px}
+.language-control{display:flex;align-items:center;margin:0 0 0 auto;flex:0 0 auto}
+.language-control select{min-width:112px;min-height:40px;padding:8px 12px;border:1px solid var(--line);border-radius:5px;background:#fff;color:var(--ink);font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}
+@media(max-width:800px){
+ .nav-wrap{gap:12px}
+ .language-control{margin-left:auto;margin-right:4px}
+ .menu-toggle{display:block;order:3}
+ .language-control{order:2}
+ .nav-links{order:4}
+}
