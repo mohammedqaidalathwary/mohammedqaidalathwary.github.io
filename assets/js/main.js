@@ -135,3 +135,12 @@ Object.assign(translations,{
 });
 
 setLanguage(document.documentElement.lang==="ar"?"ar":"en");
+
+
+/* Explicit Arabic coverage for the hero identity and researcher introduction. */
+Object.assign(translations,{
+  "Yemeni Engineer & Independent Researcher in Machine Learning and Artificial Intelligence.":"مهندس يمني وباحث مستقل في تعلّم الآلة والذكاء الاصطناعي.",
+  "Yemeni engineer and independent researcher in machine learning, artificial intelligence, and adaptive computational systems.":"مهندس يمني وباحث مستقل في مجالات تعلّم الآلة والذكاء الاصطناعي وتصميم الأنظمة الحاسوبية التكيفية.",
+  "My work includes the design and development of NeuroCortex SRDF (Self-Reinforcing Development Framework), alongside a connected series of empirical and functional studies. These projects examine reliable evaluation in imbalanced classification, decision-threshold effects, reproducible experimental methodology, and the generation, evaluation, and authorization of structural changes during system execution.":"مطوّر إطار NeuroCortex SRDF (إطار التطوير ذاتي التعزيز)، إلى جانب سلسلة مترابطة من الدراسات التجريبية والوظيفية. وتتناول هذه المشاريع موثوقية التقييم في التصنيف غير المتوازن، وتأثير عتبات القرار، والمنهجيات التجريبية القابلة لإعادة الإنتاج، وآليات توليد التغييرات البنيوية وتقييمها واعتمادها أثناء تشغيل النظام.",
+  "The research programme is documented through study protocols, execution records, empirical results, and software artifacts, with an emphasis on traceability and clear limits on the conclusions supported by each study.":"يوثّق هذا المسار البحثي من خلال بروتوكولات الدراسات وسجلات التنفيذ والنتائج التجريبية والمخرجات البرمجية، مع التركيز على قابلية تتبع الأدلة وتحديد نطاق الاستنتاجات التي تدعمها كل دراسة."
+});
